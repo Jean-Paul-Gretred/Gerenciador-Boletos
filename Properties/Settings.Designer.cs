@@ -25,7 +25,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CLIENT SECRET")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CLIENT_SECRET_H")]
         public string client_secret_h {
             get {
                 return ((string)(this["client_secret_h"]));
@@ -34,7 +34,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CLIENT iID")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CLIENT_ID_H")]
         public string client_id_h {
             get {
                 return ((string)(this["client_id_h"]));
@@ -43,7 +43,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("DEVELOPER_APPLICATION")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_DEVELOPER_APPLICATION_KEY_H")]
         public string developer_application_key_h {
             get {
                 return ((string)(this["developer_application_key_h"]));
@@ -52,7 +52,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CLIENT BASIC BB")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CLIENT_BASIC")]
         public string client_basic {
             get {
                 return ((string)(this["client_basic"]));
@@ -61,7 +61,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("BANCO DE DADOS")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_NOME_BD_PRODUCAO")]
         public string Nome_BD_PRODUÇÃO {
             get {
                 return ((string)(this["Nome_BD_PRODUÇÃO"]));
@@ -70,7 +70,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("sa")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_USUARIO_BD")]
         public string Usuario_BD {
             get {
                 return ((string)(this["Usuario_BD"]));
@@ -88,7 +88,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("SERVIDOR SQL")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_SERVIDOR_BD")]
         public string Servidor_BD {
             get {
                 return ((string)(this["Servidor_BD"]));
@@ -115,7 +115,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CERTIFICADO")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CAMINHO_CERTIFICADO")]
         public string CaminhoCertificado {
             get {
                 return ((string)(this["CaminhoCertificado"]));
@@ -124,7 +124,7 @@ namespace SwBoleto.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("SENHA CERTIFICADO")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_SENHA_CERTIFICADO")]
         public string SenhaCertificado {
             get {
                 return ((string)(this["SenhaCertificado"]));
