@@ -1,4 +1,4 @@
-# Boleto-Manager
+# Gerenciador de Boletos
 
 Aplicação desktop em C# para gerenciamento e integração bancária de boletos.
 
